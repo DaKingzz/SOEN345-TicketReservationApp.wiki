@@ -12,12 +12,8 @@ Unit tests for the `EventFilter.filter()` utility method, which filters a list o
 
 Each test starts with a fresh list of 4 events created in `@BeforeEach`:
 
-| ID | Name | Category | Date | Location | Capacity |
-|---|---|---|---|---|---|
-| 1 | Rock Concert | CONCERT | Today | Montreal | 100 |
-| 2 | Jazz Night | CONCERT | Tomorrow | Toronto | 50 |
-| 3 | Action Movie | MOVIE | Today | Montreal | 200 |
-| 4 | Soccer Game | SPORT | Tomorrow | Vancouver | 500 |
+
+<img width="1200" height="103" alt="image" src="https://github.com/user-attachments/assets/4cf8a66a-e517-4958-ac65-d977fbd00c07" />
 
 ---
 
