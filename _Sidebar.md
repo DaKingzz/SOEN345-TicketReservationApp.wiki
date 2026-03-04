@@ -1,0 +1,10 @@
+Home
+
+1. Architecture Diagram
+2. Database Design
+3. Use Case Diagram
+4. Class Diagram
+5. Sequence Diagram
+6. Unit Tests
+7. Component Tests
+8. CI/CD Pipeline
