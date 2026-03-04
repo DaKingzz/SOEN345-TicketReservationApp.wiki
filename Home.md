@@ -1,1 +1,1 @@
-
+This is a Ticket Reservation App for the course of SOEN 345.
