@@ -4,7 +4,7 @@
 - 2. Database Design
 - [3. Use Case Diagram](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Use-Case-Diagram)
 - [4. Class Diagram](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Class-Diagram)
-- 5. Sequence Diagram
+- [5. Sequence Diagram](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Sequence-Diagram)
 - 6. [Unit Tests](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Unit-Tests)
 - 7. Component Tests
 - 8. CI/CD Pipeline
