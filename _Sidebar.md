@@ -8,5 +8,6 @@
 * [6. Unit Tests](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Unit-Tests)
     * [[Event Manager|Unit-Tests/Event-Manager]]
     * [[Event Adapter|Unit-Tests/Event-Adapter]]
+    * [[Auth Manager|Unit-Tests/Auth-Manager]]
 - 7. Component Tests
 - 8. CI/CD Pipeline
