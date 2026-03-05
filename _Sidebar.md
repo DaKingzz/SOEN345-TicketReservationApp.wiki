@@ -1,5 +1,5 @@
 ### Table of Contents
-- [Home](Home)
+* [Home](Home)
 * [1. Architecture Diagram](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Architecture-Digram)
 * [2. Database Design](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Database-Design)
 * [3. Use Case Diagram](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Use-Case-Diagram)
