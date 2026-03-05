@@ -1,4 +1,5 @@
 The EventManager class serves as the data access layer for event-related operations in the ticket reservation app. It acts as a bridge between the application logic and Firebase Firestore, handling creating, updating, deleting, and fetching events(CRUD). It also enforces business rules. It checks whether the current user is logged in and whether they have admin privileges before allowing any write operations.
 
-Many dependencies are mocked to satisfy unit tests since we didn't want to prompt the firebase every build or every time the tests run.
+The mocks in this test class exist to completely isolate EventManager from any real external dependencies. Since the class relies on Firebase Firestore for database operations and AuthManager for authentication state, using real instances would require a live network connection, a configured Firebase project, and an actual authenticated user making tests slow, fragile, and environment-dependent. By mocking these dependencies and their associated return types (collections, documents, tasks, and query results), every test can run instantly, offline, and with full control over both success and failure scenarios.
+
 <img width="435" height="681" alt="image" src="https://github.com/user-attachments/assets/b5b62adf-d857-4619-8923-addfaf1ba339" />
