@@ -12,5 +12,10 @@ After every test, we would close the mocks so that they don't leak and affect ot
 
 <img width="251" height="117" alt="image" src="https://github.com/user-attachments/assets/a8b11d1a-b656-4137-9493-d8ace4c3d71e" />
 
+Test to validate that the EventManager is indeed a singleton.
+
+<img width="651" height="233" alt="image" src="https://github.com/user-attachments/assets/a11b6e9e-45c4-4e41-845e-a08024b1e873" />
+
+
 
 
