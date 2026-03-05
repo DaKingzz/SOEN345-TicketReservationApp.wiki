@@ -16,6 +16,11 @@ Test to validate that the EventManager is indeed a singleton.
 
 <img width="651" height="233" alt="image" src="https://github.com/user-attachments/assets/a11b6e9e-45c4-4e41-845e-a08024b1e873" />
 
+Test to make sure that it throws an error if you create an event without being logged into the app.
+
+<img width="702" height="163" alt="image" src="https://github.com/user-attachments/assets/240a1cb3-c2b0-4140-a71d-6e2674af3dfc" />
+
+
 
 
 
