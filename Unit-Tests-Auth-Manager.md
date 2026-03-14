@@ -2,10 +2,10 @@
 
 | Test ID | Class | Method Tested | Scenario | Expected Result | Test Type |
 |---------|-------|---------------|----------|-----------------|-----------|
-| UT-01 | AuthManager | `getInstance()` | Called multiple times | Returns the same singleton instance every time | Component Test |
-| UT-02 | AuthManager | `isLoggedIn()` | Firebase has a current authenticated user | Returns `true` | Component Test |
-| UT-03 | AuthManager | `isLoggedIn()` | Firebase has no current user (null) | Returns `false` | Component Test |
-| UT-04 | AuthManager | `logout()` | Called on an active session | Delegates to `FirebaseAuth.signOut()` | Component Test |
+| UT-01 | AuthManager | `getInstance()` | Called multiple times | Returns the same singleton instance every time | Unit Test |
+| UT-02 | AuthManager | `isLoggedIn()` | Firebase has a current authenticated user | Returns `true` | Unit Test |
+| UT-03 | AuthManager | `isLoggedIn()` | Firebase has no current user (null) | Returns `false` | Unit Test |
+| UT-04 | AuthManager | `logout()` | Called on an active session | Delegates to `FirebaseAuth.signOut()` | Unit Test |
 | UT-05 | AuthManager | `loginWithEmail()` | Auth task completes successfully | `AuthCallback.onSuccess()` is invoked | Component Test |
 | UT-06 | AuthManager | `loginWithEmail()` | Auth task fails with server error message | `AuthCallback.onFailure()` is invoked with the server error message | Component Test |
 | UT-07 | AuthManager | `registerWithEmail()` | Auth task succeeds and user is saved to Firestore | `AuthCallback.onSuccess()` is invoked after Firestore write completes | Component Test |
