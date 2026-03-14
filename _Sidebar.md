@@ -17,5 +17,4 @@
     * [[Login Activity|Test-Cases/Login-Activity]]
     * [[Create Event Activity|Test-Cases/Create-Event-Activity]]
     * [[Event Listing Activity|Test-Cases/Event-Listing-Activity]]
-- 7. Component Tests
 - 8. CI/CD Pipeline
