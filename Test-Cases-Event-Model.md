@@ -1,0 +1,3 @@
+| Test ID | Class | Method Tested | Scenario | Expected Result | Test Type |
+|---------|-------|---------------|----------|-----------------|-----------|
+| UT-01 | Event | `Event(id, name, category, date, location, capacity)` | Constructor called with all fields populated | `getEventId()`, `getName()`, `getCategory()`, `getDateTime()`, `getLocation()`, `getTotalCapacity()` all return the supplied values; `getAvailableSeats()` equals `getTotalCapacity()` | Unit Test |
