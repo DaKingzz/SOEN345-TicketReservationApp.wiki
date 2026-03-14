@@ -13,7 +13,7 @@
     * [[Event Model|Test-Cases/Event-Model]]
     * [[Event Filter|Test-Cases/Event-Filter]]
     * [[Integration-Test|Test-Cases/Integration-Tests]]
-    * [[Register-Activity|Test-Cases/Register-Activity]]
+    * [[Register Activity|Test-Cases/Register-Activity]]
     * [[Login Activity|Test-Cases/Login-Activity]]
     * [[Create Event Activity|Test-Cases/Create-Event-Activity]]
     * [[Event Listing Activity|Test-Cases/Event-Listing-Activity]]
