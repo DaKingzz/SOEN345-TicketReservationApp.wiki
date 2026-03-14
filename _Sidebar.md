@@ -5,9 +5,17 @@
 * [3. Use Case Diagram](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Use-Case-Diagram)
 * [4. Class Diagram](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Class-Diagram)
 * [5. Sequence Diagram](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Sequence-Diagram)
-* [6. Unit Tests](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Unit-Tests)
-    * [[Event Manager|Unit-Tests/Event-Manager]]
-    * [[Event Adapter|Unit-Tests/Event-Adapter]]
-    * [[Auth Manager|Unit-Tests/Auth-Manager]]
+* [6. Test Cases](https://github.com/DaKingzz/SOEN345-TicketReservationApp/wiki/Unit-Tests)
+    * [[Event Manager|Test-Cases/Event-Manager]]
+    * [[Event Adapter|Test-Cases/Event-Adapter]]
+    * [[Auth Manager|Test-Cases/Auth-Manager]]
+    * [[Input Validator|Test-Cases/input-Validator]]
+    * [[Event Model|Test-Cases/Event-Model]]
+    * [[Event Filter|Test-Cases/Event-Filter]]
+    * [[Integration-Test|Test-Cases/Integration-Tests]]
+    * [[Register-Activity|Test-Cases/Register-Activity]]
+    * [[Login Activity|Test-Cases/Login-Activity]]
+    * [[Create Event Activity|Test-Cases/Create-Event-Activity]]
+    * [[Event Listing Activity|Test-Cases/Event-Listing-Activity]]
 - 7. Component Tests
 - 8. CI/CD Pipeline
