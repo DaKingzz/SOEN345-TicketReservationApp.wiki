@@ -1,4 +1,4 @@
-### 5.12 Reservation Adapter Test Case Specifications
+
 
 | Test ID | Class | Method Tested | Scenario | Expected Result |
 |:---|:---|:---|:---|:---|
