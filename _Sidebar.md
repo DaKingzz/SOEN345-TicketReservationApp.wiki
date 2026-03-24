@@ -9,6 +9,7 @@
     * [[Event Manager|Test-Cases/Event-Manager]]
     * [[Event Adapter|Test-Cases/Event-Adapter]]
     * [[Auth Manager|Test-Cases/Auth-Manager]]
+    * [[Reservation Manager|Test-Cases/Reservation-Manager]]
     * [[Input Validator|Test-Cases/input-Validator]]
     * [[Event Model|Test-Cases/Event-Model]]
     * [[Event Filter|Test-Cases/Event-Filter]]
