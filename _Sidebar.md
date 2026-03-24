@@ -14,6 +14,7 @@
     * [[Email Manager|Test-Cases/Email-Manager]]
     * [[Input Validator|Test-Cases/input-Validator]]
     * [[Event Model|Test-Cases/Event-Model]]
+    * [[Reservation Model|Test-Cases/Reservation-Model]]
     * [[Event Filter|Test-Cases/Event-Filter]]
     * [[Integration-Test|Test-Cases/Integration-Tests]]
     * [[Register Activity|Test-Cases/Register-Activity]]
